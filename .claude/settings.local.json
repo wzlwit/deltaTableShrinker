@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(pip:*)",
+      "Bash(python:*)",
+      "Bash(gh:*)",
+      "Bash(mkdir:*)",
+      "Bash(touch:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(pwd:*)",
+      "Bash(basename:*)",
+      "Bash(conda:*)",
+      "Bash(curl:*)",
+      "Bash(echo:*)",
+      "Bash(cp:*)",
+      "Bash(mv:*)",
+      "Bash(rm:*)",
+      "Bash(pytest:*)",
+      "Bash(npm:*)",
+      "Read(/c/gitRepos/generateEmptyDeltaTableFromADSL/**)",
+      "Edit(/c/gitRepos/generateEmptyDeltaTableFromADSL/**)",
+      "Write(/c/gitRepos/generateEmptyDeltaTableFromADSL/**)"
+    ]
+  }
+}
