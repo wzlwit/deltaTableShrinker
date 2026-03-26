@@ -10,15 +10,14 @@ from azure.storage.filedatalake import DataLakeServiceClient
 from deltalake import DeltaTable, write_deltalake
 
 # ── Configuration ────────────────────────────────────────────────────────────
-SOURCE_URL = "https://rsoadlsgen2.dfs.core.windows.net/emptylocalization/CCAAnalytics/zwDelta/weeklyregressiontestorg0302/deltalake260319"
-SOURCE_URL = "https://aeth1eda766701054290abb0.dfs.core.windows.net/aeth-c0290e7e-b217-403f-9a4c-c514cc250d8e/c5cc7766-58a6-45c6-afd5-d3316a4ff307"
-SOURCE_SAS_TOKEN = \
-""
+SOURCE_URL = "https://rsoadlsgen2.dfs.core.windows.net/emptylocalization/CCAAnalytics/zwDelta/weeklyregressiontestorg0302/deltalake"
+# SOURCE_URL = "https://aeth1eda766701054290abb0.dfs.core.windows.net/aeth-c0290e7e-b217-403f-9a4c-c514cc250d8e/c5cc7766-58a6-45c6-afd5-d3316a4ff307"
+SOURCE_SAS_TOKEN = ""
 
 TO_LOCAL = False  # True → write to local folder; False → write back to ADLS
 
 # Local path when TO_LOCAL=True, support both absolute and relative paths; ignored when TO_LOCAL=False
-OUTPUT_PATH = "https://rsoadlsgen2.dfs.core.windows.net/emptylocalization/CCAAnalytics/UnifiedContactCenter/wip/deltatable"
+OUTPUT_PATH = "https://rsoadlsgen2.dfs.core.windows.net/emptylocalization/CCAAnalytics/UnifiedContactCenter/1.0.0.0/deltatable"
 OUTPUT_SAS_TOKEN = ""
 
 SAMPLE_ROW_COUNT = 1
